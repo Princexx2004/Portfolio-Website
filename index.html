@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Premium Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-bar">
+        <div class="scroll-progress" id="scroll-progress"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" data-cursor="hover">Intro<span>.</span></a>
+            <div class="menu-btn" data-cursor="hover">
+                <div class="menu-btn__burger"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-cursor="hover">Home</a></li>
+                <li><a href="#about" data-cursor="hover">About</a></li>
+                <li><a href="#skills" data-cursor="hover">Skills</a></li>
+                <li><a href="#projects" data-cursor="hover">Projects</a></li>
+                <li><a href="#experience" data-cursor="hover">Experience</a></li>
+                <li><a href="#contact" data-cursor="hover">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Advanced Animation -->
+    <section id="home" class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-glow background-glow-1"></div>
+        <div class="hero-glow background-glow-2"></div>
+
+        <div class="hero-content reveal">
+            <p class="greeting">Hello, I'm</p>
+            <h1 class="glitch-text" data-text="Subhadeep">Subhadeep</h1>
+            <h2 class="role wrapper-typing">
+                <span class="typing-text"></span><span class="cursor-blink">|</span>
+            </h2>
+            <p class="hero-description">
+                Passionate about building modern, interactive, and high-performance web applications.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary magnetic" data-cursor="hover">
+                    <span class="btn-content">View Projects <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+                <a href="#contact" class="btn btn-secondary magnetic" data-cursor="hover">
+                    <span class="btn-content">Contact Me</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">About <span>Me</span></h2>
+            <div class="about-content">
+                <div class="about-image reveal fade-left">
+                    <div class="image-wrapper">
+                        <!-- Placeholder for user profile image -->
+                        <div class="img-placeholder"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <div class="img-border"></div>
+                    </div>
+                </div>
+                <div class="about-text glass-card reveal fade-right">
+                    <h3>Web Developer & CS Student</h3>
+                    <p>I am a Computer Science Engineering student at the Institute of Technical Education and Research.
+                        I have a strong interest in web development and enjoy creating modern and interactive web
+                        applications.</p>
+                    <p>My experience includes working with technologies like HTML, CSS, JavaScript, jQuery, Bootstrap,
+                        and Java. I love learning new technologies and building projects that combine functionality with
+                        great user experience.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2027</span>
+                            <span class="stat-text">Graduation Year</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-text">Projects Built</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">B.Tech</span>
+                            <span class="stat-text">CSE Student</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Technical <span>Tools</span></h2>
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category glass-card reveal fade-left">
+                    <h3 class="category-title"><i class="fa-solid fa-laptop-code"></i> Web & Programming</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML5 / CSS3</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Java</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>jQuery & Bootstrap</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend/Tools -->
+                <div class="skill-category glass-card reveal fade-right">
+                    <h3 class="category-title"><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Environment</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Git & GitHub</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>VS Code</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Node.js</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" data-width="60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-icons reveal">
+                <div class="tech-icon floating" style="animation-delay: 0s;"><i class="fa-brands fa-java"></i></div>
+                <div class="tech-icon floating" style="animation-delay: 0.5s;"><i class="fa-brands fa-html5"></i></div>
+                <div class="tech-icon floating" style="animation-delay: 1s;"><i class="fa-brands fa-css3-alt"></i></div>
+                <div class="tech-icon floating" style="animation-delay: 1.5s;"><i class="fa-brands fa-js"></i></div>
+                <div class="tech-icon floating" style="animation-delay: 2s;"><i class="fa-brands fa-bootstrap"></i>
+                </div>
+                <div class="tech-icon floating" style="animation-delay: 2.5s;"><i class="fa-brands fa-github"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Featured <span>Work</span></h2>
+
+            <div class="project-filters reveal">
+                <button class="filter-btn active" data-filter="all" data-cursor="hover">All</button>
+                <button class="filter-btn" data-filter="web" data-cursor="hover">Web Apps</button>
+                <button class="filter-btn" data-filter="ai" data-cursor="hover">AI / Fullstack</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                    data-tilt-glare data-tilt-max-glare="0.5">
+                    <div class="project-img">
+                        <div class="img-placeholder project-placeholder"><i class="fa-solid fa-keyboard"></i></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link magnetic" data-cursor="hover"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">Web App</span>
+                        <h3>Typing Speed Tester</h3>
+                        <p>Real-time typing speed calculation with leaderboard and dark mode.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>jQuery</span>
+                            <span>Local Storage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal" data-category="ai" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                    data-tilt-glare data-tilt-max-glare="0.5">
+                    <div class="project-img">
+                        <div class="img-placeholder project-placeholder"><i class="fa-solid fa-robot"></i></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link magnetic" data-cursor="hover"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">AI Integration</span>
+                        <h3>Interview AI Agent</h3>
+                        <p>An AI-based interview practice platform that simulates interactive question-answer sessions.
+                        </p>
+                        <div class="project-tech">
+                            <span>Node.js</span>
+                            <span>LLM API</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal" data-category="web" data-tilt data-tilt-max="10" data-tilt-speed="400"
+                    data-tilt-glare data-tilt-max-glare="0.5">
+                    <div class="project-img">
+                        <div class="img-placeholder project-placeholder"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link magnetic" data-cursor="hover"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">Portfolio</span>
+                        <h3>Personal Website</h3>
+                        <p>A modern animated portfolio designed to showcase projects and skills with premium UI
+                            animations.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Education Timeline -->
+    <section id="experience" class="experience section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">My <span>Background</span></h2>
+
+            <div class="timeline">
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">2022 - 2026 (Expected)</span>
+                        <h3>B.Tech – Computer Science Engineering</h3>
+                        <h4>Institute of Technical Education and Research</h4>
+                        <p>Pursuing a bachelor's degree focusing on computer science fundamentals, modern software
+                            development practices, and developing an early passion for full-stack web engineering.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Present</span>
+                        <h3>Aspiring Web Developer</h3>
+                        <h4>Self-Taught & Project Based Learning</h4>
+                        <p>Continuously building projects and exploring technologies like Node.js, AI APIs, React, and
+                            advanced frontend animations to bridge theoretical knowledge with practical applications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+
+            <div class="contact-content">
+                <div class="contact-info reveal fade-left">
+                    <h3>Let's build something <br> <span style="color:var(--accent-1)">amazing together.</span></h3>
+                    <p style="margin-top: 1rem;">I am currently open for new opportunities or freelance projects.
+                        Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+
+                    <div class="contact-methods" style="margin-top: 2rem;">
+                        <div class="contact-method">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="method-title">Email</span>
+                                <p>prince.midnapore@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method" style="margin-top: 1.5rem;">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span class="method-title">Location</span>
+                                <p>Bhubaneshwar, Odisha, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form glass-card reveal fade-right">
+                    <form id="contactForm">
+                        <div class="input-group">
+                            <input type="text" id="name" required class="input-field" data-cursor="hover">
+                            <label for="name" class="input-label">Name</label>
+                            <span class="input-line"></span>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required class="input-field" data-cursor="hover">
+                            <label for="email" class="input-label">Email</label>
+                            <span class="input-line"></span>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" required class="input-field textarea-field" rows="4"
+                                data-cursor="hover"></textarea>
+                            <label for="message" class="input-label">Message</label>
+                            <span class="input-line"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary magnetic btn-submit" data-cursor="hover">
+                            <span class="btn-content">Send Message <i class="fa-solid fa-paper-plane"></i></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#home" class="logo" data-cursor="hover">Subhadeep<span>.</span></a>
+                    <p style="color:var(--text-secondary); margin-top:1rem;">Building modern, interactive web
+                        applications.</p>
+                </div>
+
+                <div class="social-links">
+                    <a href="mailto:prince.midnapore@gmail.com" class="social-icon magnetic" data-cursor="hover"><i
+                            class="fa-solid fa-envelope"></i></a>
+                    <a href="https://github.com/Princexx2004" class="social-icon magnetic" data-cursor="hover"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/subhadeep-patra-132b82307" class="social-icon magnetic"
+                        data-cursor="hover"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Subhadeep Patra. All Rights Reserved.</p>
+                <a href="#home" class="back-to-top magnetic" data-cursor="hover">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Vanilla Tilt for 3D Cards -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
